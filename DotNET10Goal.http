@@ -1,0 +1,22 @@
+@host = http://localhost:5080
+
+### products
+GET {{host}}/api/products
+
+### search
+GET {{host}}/api/products?term=book
+
+### one product
+GET {{host}}/api/products/1
+
+### categories
+GET {{host}}/api/categories
+
+### add products
+POST {{host}}/api/products
+Content-Type: application/json
+
+[
+  { "name": "USB-C Hub", "price": 2499, "stock": 40, "categoryId": 3 },
+  { "name": "Laptop Sleeve", "price": 1299, "stock": 60, "categoryId": 3 }
+]
